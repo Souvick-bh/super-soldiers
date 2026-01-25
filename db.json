@@ -1,4 +1,6 @@
-[{"id":1,"first_name":"Stacee","last_name":"Bauduin","contact":"897-616-3596","device":"HTC Wildfire X","ip_address":"35.169.211.185","job":"Quality Control Specialist"},
+{
+"soldiers" : [
+{"id":1,"first_name":"Stacee","last_name":"Bauduin","contact":"897-616-3596","device":"HTC Wildfire X","ip_address":"35.169.211.185","job":"Quality Control Specialist"},
 {"id":2,"first_name":"Tierney","last_name":"Grelka","contact":"449-825-7814","device":"Icemobile Flurry II","ip_address":"188.251.84.57","job":"Business Systems Development Analyst"},
 {"id":3,"first_name":"Karrah","last_name":"Pentecust","contact":"789-477-9858","device":"Pantech PG-3300","ip_address":"211.204.24.176","job":"Quality Engineer"},
 {"id":4,"first_name":"Gerti","last_name":"Feldbaum","contact":"460-577-1851","device":"Microsoft Lumia 532","ip_address":"225.189.128.31","job":"Recruiting Manager"},
@@ -7,4 +9,5 @@
 {"id":7,"first_name":"Zea","last_name":"Seawright","contact":"845-827-3177","device":"Innostream INNO 55","ip_address":"186.246.177.27","job":"Director of Sales"},
 {"id":8,"first_name":"Kristyn","last_name":"Prestedge","contact":"266-785-3849","device":"TCL 10 5G","ip_address":"2.128.4.138","job":"Desktop Support Technician"},
 {"id":9,"first_name":"Manfred","last_name":"Child","contact":"407-261-5432","device":"QMobile Noir S2","ip_address":"181.231.160.172","job":"Dental Hygienist"},
-{"id":10,"first_name":"Meg","last_name":"Semper","contact":"633-132-3994","device":"Motorola Rambler","ip_address":"218.194.198.245","job":"Senior Developer"}]
+{"id":10,"first_name":"Meg","last_name":"Semper","contact":"633-132-3994","device":"Motorola Rambler","ip_address":"218.194.198.245","job":"Senior Developer"}
+]}
